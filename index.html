@@ -319,6 +319,7 @@ function renderDetail(entry) {
         <div class="actions"><a class="button" href="${pdfPath(entry.doc)}" download="${escapeText(doc.file)}">${icon('download')} Скачать PDF</a>
         <a class="button alt" href="${pdfPath(entry.doc)}#page=${entry.page}" target="_blank" rel="noopener">Открыть страницу</a></div>` :
         '<p class="provenance">Иллюстрация создана для этой коллекции.</p>'}
+      ${entry.id === 'arc-perspective' ? `<div class="source"><div class="source-mark">${icon('file')}</div><div><strong>GROW BOX / ARC — 14 шагов</strong><small>Пошаговое руководство · 14 страниц</small></div></div><div class="actions"><a class="button" href="grow_box_arc_14_steps.pdf" download="grow_box_arc_14_steps.pdf">${icon('download')} Скачать руководство PDF</a><a class="button alt" href="grow_box_arc_14_steps.pdf" target="_blank" rel="noopener">Открыть руководство</a></div>` : ''}
       ${saveButton(entry,true)}</div>
     </article>
     ${more.length ? '<section class="related"><h2>Похожие карточки</h2><div class="related-grid">'+more.map(card).join('')+'</div></section>' : ''}`;
